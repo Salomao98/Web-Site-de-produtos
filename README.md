@@ -51,3 +51,11 @@ Controle de estado do slider
 Eventos de clique
 
 setInterval para automação
+<img width="1870" height="936" alt="Site Img" src="https://github.com/user-attachments/assets/834f3369-34f7-403a-951c-0afa91cc42af" />
+<img width="1875" height="935" alt="Site img 2" src="https://github.com/user-attachments/assets/8ab5a22f-fc30-43fe-8503-603716f7e240" />
+
+
+https://github.com/user-attachments/assets/5fbe2252-6b82-4398-878c-3c2cef2b2ccc
+
+
+
